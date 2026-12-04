@@ -1,4 +1,4 @@
-# Chapayom Creator Discovery and Ranking
+# Content Creator Discovery and Ranking for Meta
 
 I built a creator discovery and ranking tool to help Chapayom Canada compare potential Instagram partners for marketing campaigns. It makes the reasoning behind a shortlist visible so a person can review the candidates and make the final decision.
 
